@@ -1,0 +1,6 @@
+@AssetManagerAPI_HostAddress = http://localhost:5197
+
+GET {{AssetManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
